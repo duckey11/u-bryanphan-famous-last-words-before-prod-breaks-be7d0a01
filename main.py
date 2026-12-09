@@ -7,7 +7,7 @@ import stat
 
 LINE = (
     "Found it: the alerts were the bug. "
-    "I muted every one of them, prod is finally quiet. Deploying."
+    "I muted them all, prod is finally quiet. Deploying."
 )
 
 
